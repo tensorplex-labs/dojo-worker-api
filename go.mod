@@ -116,3 +116,5 @@ require (
 	google.golang.org/protobuf v1.34.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace github.com/steebchen/prisma-client-go => github.com/pochecho/prisma-client-go v0.36.1
